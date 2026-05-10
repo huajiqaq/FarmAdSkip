@@ -3,5 +3,6 @@
     <string-array name="xpdemo_scope">
         <item>com.UCMobile</item>
         <item>com.quark.browser</item>
+        <item>com.ucmobile.lite</item>
     </string-array>
 </resources>

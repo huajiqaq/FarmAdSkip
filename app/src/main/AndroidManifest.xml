@@ -13,7 +13,7 @@
             android:value="true" />
     <meta-data
             android:name="xposeddescription"
-            android:value="UC浏览器/夸克浏览器芭芭农场广告跳过" />
+            android:value="UC浏览器/UC极速版/夸克浏览器芭芭农场广告跳过" />
     <meta-data
             android:name="xposedminversion"
             android:value="82" />

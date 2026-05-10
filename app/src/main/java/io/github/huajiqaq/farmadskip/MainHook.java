@@ -7,7 +7,7 @@ import java.util.concurrent.CopyOnWriteArraySet;
 
 public class MainHook implements IXposedHookLoadPackage {
     private static final Set<String> HOOKED_CLASSES = new CopyOnWriteArraySet<>();
-    private static final String[] TARGET_PACKAGES = {"com.UCMobile", "com.quark.browser"};
+    private static final String[] TARGET_PACKAGES = {"com.UCMobile", "com.quark.browser", "com.ucmobile.lite"};
 
     @Override
     public void handleLoadPackage(LoadPackageParam lpparam) {
